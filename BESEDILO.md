@@ -12,9 +12,7 @@ S tem se zmanjša možnost konfliktov in izgube podatkov.
 
 - **Zgodovina sprememb**: vsak commit predstavlja točko v zgodovini projekta.  
 - **Veje**: omogočajo razvoj različnih funkcionalnosti vzporedno.  
-- **Skladnost (merge)**: Git zna združiti spremembe različnih razvijalcev.  
-- **Razpršenost**: vsak razvijalec ima popolno kopijo repozitorija.  
-- **Zanesljivost**: Git zagotavlja integriteto podatkov s preverjanjem hash vrednosti (SHA-1).
+- **Skladnost (merge)**: Git zna ž (SHA-1).
 
 
 ## Pogosti ukazi
