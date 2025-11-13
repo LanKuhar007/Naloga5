@@ -1,18 +1,8 @@
 # Uvod v Git
 
-Git je orodje, ki omogoča **sledenje spremembam** v datotekah in učinkovito **sodelovanje v skupinah**.
-
-Nastal je leta 2005, ko ga je Linus Torvalds razvil za upravljanje izvorne kode Linux jedra. Linus Torvalds ~ "Talk is cheap, show me the code."
-
-Nastal je leta 2005, ko ga je Linus Torvalds razvil za upravljanje izvorne kode Linux jedra.
-
-Od takrat se je Git razširil in postal **standard** v svetu razvoja programske opreme.
-
-Git omogoča, da vsak razvijalec dela **lokalno** na svojem repozitoriju, nato pa spremembe deli z drugimi preko **oddaljenega repozitorija** (npr. GitHub, GitLab ali Bitbucket).
 Git je orodje, ki omogoča **sledenje spremembam** v datotekah in učinkovito **sodelovanje v skupinah**.  
-Nastal je leta 2005, ko ga je Linus Torvalds razvil za upravljanje izvorne kode Linux jedra.  
-Od takrat se je Git razširil in postal **standard** v svetu razvoja programske opreme. |Urejanje datoteke vloga A|
-
+Nastal je leta 2005, ko ga je Linus Torvalds razvil za upravljanje izvorne kode Linux jedra. Linus Torvalds ~ "Talk is cheap, show me the code."  
+Od takrat se je Git razširil in postal **standard** v svetu razvoja programske opreme.
 
 Git omogoča, da vsak razvijalec dela **lokalno** na svojem repozitoriju, nato pa spremembe deli z drugimi preko **oddaljenega repozitorija** (npr. GitHub, GitLab ali Bitbucket).  
 S tem se zmanjša možnost konfliktov in izgube podatkov.
@@ -20,17 +10,10 @@ S tem se zmanjša možnost konfliktov in izgube podatkov.
 
 ## Glavne značilnosti
 
-<<<<<<< HEAD
-- **Zgodovina sprememb**: vsak commit predstavlja točko v zgodovini projekta.
-- **Veje**: omogočajo razvoj različnih funkcionalnosti vzporedno.
-- **Skladnost (merge)**: Git zna združiti spremembe različnih razvijalcev.
-- **Razpršenost**: vsak razvijalec ima popolno kopijo repozitorija.
-=======
 - **Zgodovina sprememb**: vsak commit predstavlja točko v zgodovini projekta.  
 - **Veje**: omogočajo razvoj različnih funkcionalnosti vzporedno.  
 - **Skladnost (merge)**: Git zna združiti spremembe različnih razvijalcev.  
 - **Razpršenost**: vsak razvijalec ima popolno kopijo repozitorija.  
->>>>>>> a1f27ff (Add files via upload)
 - **Zanesljivost**: Git zagotavlja integriteto podatkov s preverjanjem hash vrednosti (SHA-1).
 
 
